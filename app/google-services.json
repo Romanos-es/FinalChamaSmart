@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353088755556",
+    "project_id": "rom111",
+    "storage_bucket": "rom111.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353088755556:android:fd912a9f3c8e75c14a4c71",
+        "android_client_info": {
+          "package_name": "com.rom.chamaup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDTQsXdaglDv83SVpBj3Kglmh-LF4nX0o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
